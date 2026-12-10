@@ -1,36 +1,124 @@
-## Hi there ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+<div align="center">
+  <img alt="EARL // FRONT-END DEVELOPER" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=EARL%20%F0%9F%92%95%20EARL&fontSize=48&fontColor=fff5fb&animation=twinkling&color=0:11111b,35:f38ba8,70:cba6f7,100:89b4fa">
+</div>
 
-# 💫 About Me:
-<br> Hi, Im Earl a 16-year-old ICT student from General Santos, Philippines, and an aspiring front-end junior developer focused on turning ideas into functional, engaging websites, and user-friendly web experiences. Im always building, learning, and sharpening my skills through hands-on projects.<br>              For me, coding is more than writing lines of code. Its a way to solve problems, explore creative ideas, and create digital experiences people can genuinely use. My goal is to grow as a developer, take on new challenges, and contribute to projects that makes a positive impact.
+<div align="center">
+  <img
+    src="https://api.dicebear.com/9.x/adventurer/svg?seed=Kotoko&backgroundColor=f38ba8,cba6f7,89b4fa&backgroundType=gradientLinear&radius=50"
+    alt="Kotoko-inspired anime-style cover character"
+    width="220"
+  >
+</div>
 
+<div align="center">
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Earl-dev-arch&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Earl-dev-arch&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Earl-dev-arch&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### 💖 `PLAYER: EARL` &nbsp;・&nbsp; `LV. 16` &nbsp;・&nbsp; `CLASS: ICT STUDENT`
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Earl-dev-arch&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+**Turning ideas into websites, one commit at a time.**
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Earl-dev-arch&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
+
+<a href="https://github.com/Earl-dev-arch">
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-ff79c6?style=for-the-badge&labelColor=1a1a2e">
+</a>
+<a href="https://github.com/Earl-dev-arch?tab=repositories">
+  <img src="https://img.shields.io/badge/LOCATION-GENERAL%20SANTOS%2C%20PH-9d4edd?style=for-the-badge&labelColor=1a1a2e">
+</a>
+<img src="https://komarev.com/ghpvc/?username=Earl-dev-arch&style=for-the-badge&color=f38ba8&label=PROFILE+VISITS">
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Earl-dev-arch&icon=3&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --><!--
-**Earl-dev-arch/Earl-dev-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌸 Character Profile
 
-Here are some ideas to get you started:
+```js
+const EARL = {
+  title: "Aspiring Front-End Developer",
+  origin: "General Santos, Philippines",
+  mode: "Learning + Building",
+  energy: ["Creative", "Curious", "Persistent"],
+  goal: "Create digital experiences people enjoy using",
+  sideQuest: "Become better every day"
+};
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> *"A little progress every day becomes a legendary skillset."*
+
+## ✦ Current Quests
+
+- [ ] Build more responsive and accessible web projects
+- [ ] Master modern JavaScript patterns
+- [ ] Learn a production-ready front-end framework
+- [ ] Improve database and back-end fundamentals
+- [ ] Ship a portfolio that feels uniquely mine
+
+## 🎀 Loadout
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python&perline=5&theme=dark" alt="Languages">
+</a>
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=bootstrap,tailwind,nodejs,mysql,codeigniter&perline=5&theme=dark" alt="Frameworks and tools">
+</a>
+<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify,cloudflare&perline=5&theme=dark" alt="Deployment and version control">
+</a>
+
+</div>
+
+## 🌙 GitHub Chronicle
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Earl-dev-arch&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api?username=Earl-dev-arch&theme=default&hide_border=true&include_all_commits=true&count_private=false&border_radius=12" alt="GitHub stats">
+</picture>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Earl-dev-arch&theme=tokyonight&hide_border=true&border_radius=12">
+  <img src="https://streak-stats.demolab.com/?user=Earl-dev-arch&theme=default&hide_border=true&border_radius=12" alt="GitHub streak">
+</picture>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Earl-dev-arch&theme=tokyonight&hide_border=true&include_all_commits=true&layout=compact&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Earl-dev-arch&theme=default&hide_border=true&include_all_commits=true&layout=compact&border_radius=12" alt="Top languages">
+</picture>
+
+</div>
+
+## 🏆 Achievement List
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Earl-dev-arch&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&margin-h=10&column=4">
+  <img src="https://github-profile-trophy.vercel.app/?username=Earl-dev-arch&theme=flat&no-frame=true&no-bg=true&margin-w=6&margin-h=10&column=4" alt="GitHub trophies">
+</picture>
+
+</div>
+
+## 🎮 Activity Log
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Earl-dev-arch&theme=tokyo-night&hide_border=true&area=true&custom_title=EARL%27S%20CONTRIBUTION%20PATH" alt="Contribution graph">
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌸 Inspired by anime, powered by curiosity.
+
+**[Visit my GitHub](https://github.com/Earl-dev-arch) · Let's build something memorable**
+
+</div>
