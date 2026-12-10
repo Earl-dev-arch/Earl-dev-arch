@@ -1,10 +1,25 @@
 <div align="center">
-  <img
-    src="1408026.png"
-    alt="Gals Can't Be Kind to Otaku!?"
-    width="500"
-    height="220"
-  >
+  <table align="center">
+    <tr>
+      <td colspan="3" align="center">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="110"></td>
+      <td align="center"><img src="1408026.png" alt="Gals Can't Be Kind to Otaku!?" width="500"></td>
+      <td align="center"><img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="110"></td>
+    </tr>
+    <tr>
+      <td colspan="3" align="center">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+        <img src="https://media.tenor.com/bx7hbOEm4gMAAAAm/sakura-leaves.webp" alt="Falling sakura petals" width="100">
+      </td>
+    </tr>
+  </table>
 
   # 👋 Hi, I'm Earl
 
