@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 
 # 💫 About Me:
 <br> Hi, Im Earl a 16-year-old ICT student from General Santos, Philippines, and an aspiring front-end junior developer focused on turning ideas into functional, engaging websites, and user-friendly web experiences. Im always building, learning, and sharpening my skills through hands-on projects.<br>              For me, coding is more than writing lines of code. Its a way to solve problems, explore creative ideas, and create digital experiences people can genuinely use. My goal is to grow as a developer, take on new challenges, and contribute to projects that makes a positive impact.
