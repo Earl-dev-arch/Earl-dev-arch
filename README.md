@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://cdn.myanimelist.net/images/anime/1956/155456.jpg"
+    src="1408026.png"
     alt="Gals Can't Be Kind to Otaku!?"
     width="230"
   >
