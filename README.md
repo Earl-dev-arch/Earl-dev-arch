@@ -23,10 +23,4 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --><!--
 **Earl-dev-arch/Earl-dev-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-* 🌍  I'm based in General Santos, Philippines
-* 🖥️  See my portfolio at [Lrae.DEV](http://lraedev.vercel.app)
-* ✉️  You can contact me at [codthenew@gmail.com](mailto:codthenew@gmail.com)
-* 🧠  I'm currently learning React.js
-* 👥  I'm looking to collaborate on Useful Projects
-* 💬  Ask me about I'm Batman
 
