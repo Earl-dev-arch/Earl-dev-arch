@@ -2,7 +2,8 @@
   <img
     src="1408026.png"
     alt="Gals Can't Be Kind to Otaku!?"
-    width="230"
+    width="500"
+    height="220"
   >
 
   # 👋 Hi, I'm Earl
